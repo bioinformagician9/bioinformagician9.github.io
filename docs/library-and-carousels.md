@@ -5,15 +5,15 @@ The Library section shows every PDF listed in `carousels/carousels.json`. While 
 ## Add a new carousel
 
 1. Export the carousel from Canva (or wherever you made it) as a PDF.
-2. Give it a short file name with no spaces, numbered after the last one, for example `10-bam-files.pdf`.
+2. Give it a short file name with no spaces, numbered after the last one, for example `11-bam-files.pdf`.
 3. Upload it to the `carousels/` folder. On github.com: open the repo, click `carousels`, then **Add file → Upload files**.
-4. Make the card cover: export the carousel's first slide as a JPG about 600 px wide (in Canva: Share → Download → JPG, page 1) and upload it to `carousels/covers/` with the same name as the PDF (`10-bam-files.jpg`).
+4. Make the card cover: export the carousel's first slide as a JPG about 600 px wide (in Canva: Share → Download → JPG, page 1) and upload it to `carousels/covers/` with the same name as the PDF (`11-bam-files.jpg`).
 5. Open `carousels/carousels.json` on github.com and click the pencil icon to edit.
 6. Add an entry for it as the **first** line inside the `[`, with a comma after it. The list is newest first:
 
 ```json
 [
-  {"type": "carousel", "title": "BAM files, explained", "file": "carousels/10-bam-files.pdf", "linkedin": "https://www.linkedin.com/posts/your-post-link", "pages": 9, "cover": "carousels/covers/10-bam-files.jpg"},
+  {"type": "carousel", "title": "BAM files, explained", "file": "carousels/11-bam-files.pdf", "linkedin": "https://www.linkedin.com/posts/your-post-link", "pages": 9, "cover": "carousels/covers/11-bam-files.jpg"},
   {"type": "carousel", "title": "Blood vs saliva vs tumor: why sample type matters", ...},
   ...
 ]

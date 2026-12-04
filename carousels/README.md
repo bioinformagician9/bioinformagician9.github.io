@@ -2,14 +2,14 @@
 
 The Library on the site reads `carousels.json`. To add a new carousel:
 
-1. **PDF:** upload it to this folder with a short name and no spaces, numbered after the last one, for example `10-bam-files.pdf`.
-2. **Cover:** upload its first slide as a JPG about 600 px wide to `covers/`, with the same name (`covers/10-bam-files.jpg`).
+1. **PDF:** upload it to this folder with a short name and no spaces, numbered after the last one, for example `11-bam-files.pdf`.
+2. **Cover:** upload its first slide as a JPG about 600 px wide to `covers/`, with the same name (`covers/11-bam-files.jpg`).
 3. **Entry:** add one line at the **top** of `carousels.json` (newest first), followed by a comma:
 
 ```json
 [
-  {"type": "carousel", "title": "BAM files, explained", "file": "carousels/10-bam-files.pdf", "linkedin": "https://www.linkedin.com/posts/...", "pages": 9, "cover": "carousels/covers/10-bam-files.jpg"},
-  {"type": "carousel", "title": "Blood vs saliva vs tumor: why sample type matters", ...}
+  {"type": "carousel", "title": "BAM files, explained", "file": "carousels/11-bam-files.pdf", "linkedin": "https://www.linkedin.com/posts/...", "pages": 9, "cover": "carousels/covers/11-bam-files.jpg"},
+  {"type": "carousel", "title": "What is a genome track?", ...}
 ]
 ```
 
@@ -23,6 +23,6 @@ Fields:
 - `type` is `carousel` or `guide`.
 - `pages` is the number of slides.
 - `linkedin` is optional and must start with `https://`.
-- `cover` is the first slide as a JPG in `covers/`; it becomes the card's front. To make it on your computer: `pdftoppm -jpeg -f 1 -l 1 -singlefile -scale-to-x 600 -scale-to-y -1 carousels/10-bam-files.pdf carousels/covers/10-bam-files`.
+- `cover` is the first slide as a JPG in `covers/`; it becomes the card's front. To make it on your computer: `pdftoppm -jpeg -f 1 -l 1 -singlefile -scale-to-x 600 -scale-to-y -1 carousels/11-bam-files.pdf carousels/covers/11-bam-files`.
 - A guide with no cover image can use `kicker`, `headline`, `mark` and `sub` to get a designed cover. See `docs/library-and-carousels.md`.
 - The order in the file is the order on the site. Guides sit at the end.

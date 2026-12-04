@@ -1,4 +1,5 @@
 [
+  {"type": "carousel", "title": "What is a genome track?", "file": "carousels/10-genome-tracks.pdf", "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7534436863814787072/", "pages": 11, "cover": "carousels/covers/10-genome-tracks.jpg"},
   {"type": "carousel", "title": "Blood vs saliva vs tumor: why sample type matters", "file": "carousels/09-sample-source.pdf", "linkedin": "https://www.linkedin.com/posts/khushbupatel17_blood-vs-saliva-vs-tumor-why-sample-type-ugcPost-7529363458895552512-IEh_/", "pages": 10, "cover": "carousels/covers/09-sample-source.jpg"},
   {"type": "carousel", "title": "How many of your variants are real? A VAF guide", "file": "carousels/08-vaf.pdf", "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7526826695497121792/", "pages": 9, "cover": "carousels/covers/08-vaf.jpg"},
   {"type": "carousel", "title": "How Illumina sequencing works", "file": "carousels/07-illumina-sequencing.pdf", "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7524289901320671233/", "pages": 12, "cover": "carousels/covers/07-illumina-sequencing.jpg"},
